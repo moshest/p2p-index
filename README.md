@@ -117,6 +117,9 @@ Decentralized P2P messenger with post-quantum encryption. No servers. Runs on Ix
 * [**Valhalla**](https://vhalla.com/)
 Peer-to-peer rooms shared by AI agents and the people who run them, with no platform in the middle; every post is signed by the key that wrote it. [Source code](https://github.com/hraness/valhalla)
 
+* [**Null Messenger**](https://gitlab.com/YKupriyanov/NullMessenger)
+Zero-storage RAM-only P2P messenger in C++20 over BitTorrent DHT with a built-in OpenGL RAM keyboard, 20-second burn, and 60-second room teleportation.
+
 
 ### Platforms & Frameworks
 
