@@ -190,6 +190,10 @@ Decentralised crowdfunding built on Etherum
 * [**Unstoppable**](https://unstoppable.money)
 Fully decentralised wallet app built on Bitcoin and Ethereum blockchains
 
+* [**Nano**](https://nano.org/)
+Feeless, open-source peer-to-peer currency. Each account has its own chain
+(block lattice) and nodes confirm transactions by representative voting.
+
 
 ### Data Transfer & Streaming
 
