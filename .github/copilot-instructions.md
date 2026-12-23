@@ -57,7 +57,7 @@ ALWAYS perform these validations when making changes:
 3. **Content Structure Validation**
    - Ensure new projects are added to the correct category section
    - Maintain consistent formatting: `* [**ProjectName**](URL)\nProject description.`
-   - Preserve alphabetical ordering within categories when possible
+   - Append new projects at the end of their category section
 
 ### Manual Testing Scenarios
 
